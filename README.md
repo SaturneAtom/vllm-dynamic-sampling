@@ -46,6 +46,4 @@ the boost.
   prefix itself. Boosting the form doesn't reconstruct the meaning.
 
 ## Conclusion
-Steering an LLM via surface-level logits isn't the right abstraction 
-layer. You'd need to intervene on activations / residual stream, or 
-use a system prompt — which costs nothing and works better.
+This experiment suggests that simple surface-level token boosting is not the right abstraction layer for inducing complex behaviors such as caution or reflection. You'd need to intervene on activations / residual stream, or use a system prompt — which costs nothing and works better.
